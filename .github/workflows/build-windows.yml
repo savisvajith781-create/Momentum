@@ -18,6 +18,9 @@ jobs:
         with:
           channel: 'stable'
 
+      - name: Regenerate missing Windows scaffolding
+        run: flutter create --platforms=windows .
+
       - name: Enable Windows desktop support
         run: flutter config --enable-windows-desktop
 
